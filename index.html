@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="二十根號二的個人電子名片網站">
+  <title>二十根號二 | 個人電子名片</title>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="aurora" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+  <canvas id="formulaCanvas" aria-hidden="true"></canvas>
+  <div class="jump-scare" aria-hidden="true">
+    <div class="scare-flash"></div>
+    <div class="scare-face">
+      <span class="scare-root">√</span>
+      <span class="scare-eye left"></span>
+      <span class="scare-eye right"></span>
+      <span class="scare-mouth">20√2</span>
+    </div>
+    <div class="scare-formulas">
+      <span>lim?</span>
+      <span>∑!</span>
+      <span>x ≠ x</span>
+      <span>Q.E.D.</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="回到首頁">
+      <span class="brand-mark">20√2</span>
+      <span data-i18n="brand">二十根號二</span>
+    </a>
+    <nav class="nav-links" aria-label="主選單">
+      <a href="#about" data-i18n="navAbout">關於</a>
+      <a href="#works" data-i18n="navWorks">事蹟</a>
+      <a href="#contact" data-i18n="navContact">聯絡</a>
+    </nav>
+    <div class="header-actions">
+      <button class="pill-button" id="langToggle" type="button" aria-label="切換語言">EN</button>
+      <button class="icon-button" id="themeToggle" type="button" aria-label="切換深淺色主題">
+        <span class="sun"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow reveal" data-i18n="heroEyebrow">森林系數學家 / 虛構人物檔案</p>
+        <h1 class="hero-title reveal" data-i18n="heroTitle">二十根號二</h1>
+        <p class="hero-subtitle reveal" data-i18n="heroSubtitle">二十根號二是唸二十根號二嗎</p>
+        <p class="hero-description reveal" data-i18n="heroDesc">
+          熱愛出數學題，擅長把午餐、捷運和森林裡的光線都變成一道剛好讓人皺眉的題目。
+        </p>
+        <div class="hero-actions reveal">
+          <a class="primary-button" href="#contact" data-i18n="heroCta">交換名片</a>
+          <a class="secondary-button" href="#works" data-i18n="heroAlt">查看事蹟</a>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal" aria-label="二十根號二的抽象個人影像">
+        <div class="math-device">
+          <div class="device-glow"></div>
+          <div class="portrait-card">
+            <div class="portrait-scene">
+              <div class="forest-sun"></div>
+              <div class="moon-rings"></div>
+              <div class="light-beam beam-one"></div>
+              <div class="light-beam beam-two"></div>
+              <div class="backlight"></div>
+              <div class="pine-line back">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+              <div class="forest-layer far">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+              <div class="forest-layer near">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+              <div class="pine-line front">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+              <div class="light-trail"></div>
+              <div class="forest-floor"></div>
+              <div class="avatar" aria-hidden="true">
+                <div class="root-symbol">√</div>
+                <div class="genius-halo">∴</div>
+                <div class="avatar-head">
+                  <div class="face">
+                    <div class="glasses">
+                      <span></span>
+                      <span></span>
+                    </div>
+                    <div class="piercing-gaze">
+                      <i></i>
+                      <i></i>
+                    </div>
+                    <div class="judgement-line"></div>
+                  </div>
+                </div>
+                <div class="avatar-body">
+                  <div class="badge">20√2</div>
+                  <div class="equation-sash">∀x ≠ 20√2</div>
+                </div>
+                <div class="floating-formula formula-a">x²</div>
+                <div class="floating-formula formula-b">∑</div>
+              </div>
+            </div>
+            <div class="formula-strip">
+              <span>20√2</span>
+              <span>x² + y² = 森</span>
+              <span>∫ curiosity dx</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="ticker" aria-hidden="true">
+        <div class="ticker-track">
+          <span>20√2</span><span>森林綠</span><span>數學題</span><span>即時切換</span><span>GSAP</span>
+          <span>20√2</span><span>Forest</span><span>Problems</span><span>Motion</span><span>Card</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats section">
+      <article class="stat-card reveal">
+        <strong data-count="282">0</strong>
+        <span data-i18n="statOne">每月虛構題目</span>
+      </article>
+      <article class="stat-card reveal">
+        <strong data-count="17">0</strong>
+        <span data-i18n="statTwo">森林靈感筆記</span>
+      </article>
+      <article class="stat-card reveal">
+        <strong data-count="99">0</strong>
+        <span data-i18n="statThree">讓朋友沉默的機率</span>
+      </article>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="section-heading reveal">
+        <p class="eyebrow" data-i18n="aboutEyebrow">About</p>
+        <h2 data-i18n="aboutTitle">關於我</h2>
+      </div>
+      <div class="about-grid">
+        <article class="glass-panel reveal">
+          <h3 data-i18n="profileTitle">個人檔案</h3>
+          <p data-i18n="profileText">
+            二十根號二是一位虛構的題目設計師，專門把日常生活拆成未知數，再用溫柔但刁鑽的方式讓大家重新計算世界。
+          </p>
+        </article>
+        <article class="glass-panel reveal">
+          <h3 data-i18n="interestTitle">興趣</h3>
+          <p data-i18n="interestText">
+            出數學題、收集鉛筆屑、研究樹影的斜率，以及把咖啡拉花命名為極限不存在。
+          </p>
+        </article>
+        <article class="glass-panel reveal">
+          <h3 data-i18n="mottoTitle">座右銘</h3>
+          <p data-i18n="mottoText">
+            如果答案太簡單，那就把題目拿去森林裡曬一下午。
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="works section" id="works">
+      <div class="section-heading reveal">
+        <p class="eyebrow" data-i18n="worksEyebrow">Highlights</p>
+        <h2 data-i18n="worksTitle">關於我 - 事蹟</h2>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item reveal">
+          <span class="year">2024</span>
+          <h3 data-i18n="workOneTitle">創辦「早安微積分」</h3>
+          <p data-i18n="workOneText">每天早上 7:02 發出一道讓人醒得很徹底的題目，粉絲數一度達到虛構的 12 萬。</p>
+        </article>
+        <article class="timeline-item reveal">
+          <span class="year">2025</span>
+          <h3 data-i18n="workTwoTitle">完成森林斜率採集計畫</h3>
+          <p data-i18n="workTwoText">在 33 棵樹影裡找到 108 種函數曲線，並把成果做成可翻頁的口袋筆記。</p>
+        </article>
+        <article class="timeline-item reveal">
+          <span class="year">2026</span>
+          <h3 data-i18n="workThreeTitle">發表「根號系人格測驗」</h3>
+          <p data-i18n="workThreeText">以 8 題情境題判斷你是有理數、無理數，還是單純午餐沒吃飽。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="showcase section">
+      <div class="showcase-copy reveal">
+        <p class="eyebrow" data-i18n="showcaseEyebrow">Motion Data</p>
+        <h2 data-i18n="showcaseTitle">動態資料牆</h2>
+        <p data-i18n="showcaseText">
+          每一張卡片都會在滾動時浮現，像一台安靜但很會算的森林系筆電。
+        </p>
+      </div>
+      <div class="data-wall">
+        <article class="data-tile reveal">
+          <span>01</span>
+          <strong data-i18n="tileOneTitle">題目風格</strong>
+          <p data-i18n="tileOneText">看似生活化，最後會突然需要配方法。</p>
+        </article>
+        <article class="data-tile reveal">
+          <span>02</span>
+          <strong data-i18n="tileTwoTitle">擅長工具</strong>
+          <p data-i18n="tileTwoText">白板、原子筆、森林光線、非常大的括號。</p>
+        </article>
+        <article class="data-tile reveal">
+          <span>03</span>
+          <strong data-i18n="tileThreeTitle">合作邀約</strong>
+          <p data-i18n="tileThreeText">題目設計、教育活動、奇怪但可愛的數學企劃。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="contact-panel reveal">
+        <div>
+          <p class="eyebrow" data-i18n="contactEyebrow">Contact</p>
+          <h2 data-i18n="contactTitle">聯絡我</h2>
+          <p data-i18n="contactText">想收到一道專屬數學題，或只是想確認二十根號二到底怎麼唸，都歡迎來訊。</p>
+        </div>
+        <div class="contact-links">
+          <a href="mailto:hello@20root2.example">hello@20root2.example</a>
+          <a href="#" aria-label="Instagram">Instagram / @twentyroot.two</a>
+          <a href="#" aria-label="Threads">Threads / @sqrtforest</a>
+          <a href="#" aria-label="GitHub">GitHub / root-20-2</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span data-i18n="footer">© 2026 二十根號二。此網站內容皆為虛構。</span>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
